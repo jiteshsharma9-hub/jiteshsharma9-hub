@@ -5,7 +5,7 @@
 
 - ⚡ Fun fact **I AM FUNNY**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: 9315893231</h3>
 <p align="left">
 </p>
 
